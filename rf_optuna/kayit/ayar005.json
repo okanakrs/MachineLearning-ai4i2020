@@ -1,0 +1,10 @@
+{
+  "inputs": 8,
+  "n_estimators": 400,
+  "max_depth": 40,
+  "min_samples_split": 2,
+  "min_samples_leaf": 7,
+  "max_features": 0.75,
+  "criterion": "gini",
+  "class_weight": "balanced_subsample"
+}

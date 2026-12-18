@@ -1,0 +1,13 @@
+{
+  "inputs": 13,
+  "depth": 3,
+  "width": 128,
+  "batch": 16,
+  "activation": "LeakyReLU",
+  "optimizer": "Adam",
+  "lr": 0.00012974524965512937,
+  "weight": 3.853102118532676,
+  "decay": 0.00318432670255504,
+  "dropout": 0.004459966697775555,
+  "bn": false
+}

@@ -1,0 +1,130 @@
+<!doctype html><html lang="tr"><meta charset="utf-8"><title>Makine arızası sınıflandırması</title>
+    <style>body{font:17px/1.6 system-ui;color:#123449;max-width:1050px;margin:4% auto;padding:15px}
+    h1,h2{color:#056b68}img{width:100%}table{border-collapse:collapse;font-size:14px}
+    td,th{padding:7px;border-bottom:1px solid #ccc}th{background:#def1ee}div{overflow:auto}</style>
+    <h1>Makine arızası sınıflandırması</h1><p>Deney 67 · 13 giriş · 47 epoch ·
+    Karar eşiği 0.501341</p>
+    <p>Beş katlamanın dış doğrulama tahminleri birleştirildi. Arıza F1 puanını en yüksek yapan
+    eşik ve yapılandırma seçildi. Seçim F1 değeri 76.43%. Her katlamada eğitim
+    kayıtlarının %15’i erken durdurmaya ayrıldı. Nihai MLP, en iyi epoch sayılarının medyanıyla
+    geliştirme kümesinin tamamında yeniden eğitildi.</p>
+    <h2>Test • 1500 kayıt</h2><p>MLP 51 arızanın 39 tanesini buldu.
+    Yanlış alarm sayısı 4, kaçırılan arıza sayısı 12.
+    Referans modeller 11 giriş kullanır. Test kayıtları bu çalışmadaki seçime katılmadı.
+    Önceki denemelerle aynı kaynaktan geldikleri için bağımsız saha doğrulaması gerekebilir.</p>
+    <div><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>F1</th>
+      <th>Precision</th>
+      <th>Recall</th>
+      <th>Accuracy</th>
+      <th>AP</th>
+      <th>AUC</th>
+      <th>TN</th>
+      <th>FP</th>
+      <th>FN</th>
+      <th>TP</th>
+      <th>Esik</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>MLP</th>
+      <td>0.8298</td>
+      <td>0.9070</td>
+      <td>0.7647</td>
+      <td>0.9893</td>
+      <td>0.9114</td>
+      <td>0.9941</td>
+      <td>1445.0</td>
+      <td>4.0</td>
+      <td>12.0</td>
+      <td>39.0</td>
+      <td>0.5013</td>
+    </tr>
+    <tr>
+      <th>Lojistik regresyon</th>
+      <td>0.4685</td>
+      <td>0.4333</td>
+      <td>0.5098</td>
+      <td>0.9607</td>
+      <td>0.5055</td>
+      <td>0.9228</td>
+      <td>1415.0</td>
+      <td>34.0</td>
+      <td>25.0</td>
+      <td>26.0</td>
+      <td>0.8946</td>
+    </tr>
+    <tr>
+      <th>Random Forest</th>
+      <td>0.9307</td>
+      <td>0.9400</td>
+      <td>0.9216</td>
+      <td>0.9953</td>
+      <td>0.9345</td>
+      <td>0.9897</td>
+      <td>1446.0</td>
+      <td>3.0</td>
+      <td>4.0</td>
+      <td>47.0</td>
+      <td>0.3200</td>
+    </tr>
+  </tbody>
+</table></div><img src="ozet.png"><img src="egriler.png"><h2>Hiperparametreler</h2><p>fANOVA tahminleri bu arama aralığına özgüdür.</p><img src="onem.png">
+    <h2>MLP ayarları</h2><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>Değer</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>depth</th>
+      <td>3</td>
+    </tr>
+    <tr>
+      <th>inputs</th>
+      <td>13</td>
+    </tr>
+    <tr>
+      <th>width</th>
+      <td>64</td>
+    </tr>
+    <tr>
+      <th>batch</th>
+      <td>16</td>
+    </tr>
+    <tr>
+      <th>activation</th>
+      <td>ReLU</td>
+    </tr>
+    <tr>
+      <th>optimizer</th>
+      <td>Adam</td>
+    </tr>
+    <tr>
+      <th>lr</th>
+      <td>0.000619</td>
+    </tr>
+    <tr>
+      <th>weight</th>
+      <td>1.2229</td>
+    </tr>
+    <tr>
+      <th>decay</th>
+      <td>0.000013</td>
+    </tr>
+    <tr>
+      <th>dropout</th>
+      <td>0.031005</td>
+    </tr>
+    <tr>
+      <th>bn</th>
+      <td>False</td>
+    </tr>
+  </tbody>
+</table></html>

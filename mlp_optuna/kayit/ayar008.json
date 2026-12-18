@@ -1,0 +1,13 @@
+{
+  "inputs": 13,
+  "depth": 4,
+  "width": 128,
+  "batch": 64,
+  "activation": "Tanh",
+  "optimizer": "SGD",
+  "lr": 0.0042856634196503434,
+  "weight": 2.4044240360019034,
+  "decay": 0.0001994895865188259,
+  "dropout": 0.4086111001006079,
+  "bn": false
+}

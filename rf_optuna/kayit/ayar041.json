@@ -1,0 +1,10 @@
+{
+  "inputs": 13,
+  "n_estimators": 1200,
+  "max_depth": 17,
+  "min_samples_split": 5,
+  "min_samples_leaf": 2,
+  "max_features": 0.75,
+  "criterion": "entropy",
+  "class_weight": "balanced_subsample"
+}

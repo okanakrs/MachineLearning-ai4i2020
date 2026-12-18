@@ -1,0 +1,130 @@
+<!doctype html><html lang="tr"><meta charset="utf-8"><title>Hızlı kontrol • Eğitim sonuçlarını raporda kullanma</title>
+    <style>body{font:17px/1.6 system-ui;color:#123449;max-width:1050px;margin:4% auto;padding:15px}
+    h1,h2{color:#056b68}img{width:100%}table{border-collapse:collapse;font-size:14px}
+    td,th{padding:7px;border-bottom:1px solid #ccc}th{background:#def1ee}div{overflow:auto}</style>
+    <h1>Hızlı kontrol • Eğitim sonuçlarını raporda kullanma</h1><p>Deney 1 · 8 giriş · 3 epoch ·
+    Karar eşiği 0.554939</p>
+    <p>Beş katlamanın dış doğrulama tahminleri birleştirildi. Arıza F1 puanını en yüksek yapan
+    eşik ve yapılandırma seçildi. Seçim F1 değeri 46.53%. Her katlamada eğitim
+    kayıtlarının %15’i erken durdurmaya ayrıldı. Nihai MLP, en iyi epoch sayılarının medyanıyla
+    geliştirme kümesinin tamamında yeniden eğitildi.</p>
+    <h2>Test • 1500 kayıt</h2><p>MLP 51 arızanın 29 tanesini buldu.
+    Yanlış alarm sayısı 27, kaçırılan arıza sayısı 22.
+    Referans modeller 11 giriş kullanır. Test kayıtları bu çalışmadaki seçime katılmadı.
+    Önceki denemelerle aynı kaynaktan geldikleri için bağımsız saha doğrulaması gerekebilir.</p>
+    <div><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>F1</th>
+      <th>Precision</th>
+      <th>Recall</th>
+      <th>Accuracy</th>
+      <th>AP</th>
+      <th>AUC</th>
+      <th>TN</th>
+      <th>FP</th>
+      <th>FN</th>
+      <th>TP</th>
+      <th>Esik</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>MLP</th>
+      <td>0.5421</td>
+      <td>0.5179</td>
+      <td>0.5686</td>
+      <td>0.9673</td>
+      <td>0.5831</td>
+      <td>0.9177</td>
+      <td>1422.0</td>
+      <td>27.0</td>
+      <td>22.0</td>
+      <td>29.0</td>
+      <td>0.5549</td>
+    </tr>
+    <tr>
+      <th>Lojistik regresyon</th>
+      <td>0.4685</td>
+      <td>0.4333</td>
+      <td>0.5098</td>
+      <td>0.9607</td>
+      <td>0.5055</td>
+      <td>0.9228</td>
+      <td>1415.0</td>
+      <td>34.0</td>
+      <td>25.0</td>
+      <td>26.0</td>
+      <td>0.8946</td>
+    </tr>
+    <tr>
+      <th>Random Forest</th>
+      <td>0.9400</td>
+      <td>0.9592</td>
+      <td>0.9216</td>
+      <td>0.9960</td>
+      <td>0.9333</td>
+      <td>0.9761</td>
+      <td>1447.0</td>
+      <td>2.0</td>
+      <td>4.0</td>
+      <td>47.0</td>
+      <td>0.4000</td>
+    </tr>
+  </tbody>
+</table></div><img src="ozet.png"><img src="egriler.png">
+    <h2>MLP ayarları</h2><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>Değer</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>depth</th>
+      <td>3</td>
+    </tr>
+    <tr>
+      <th>inputs</th>
+      <td>8</td>
+    </tr>
+    <tr>
+      <th>width</th>
+      <td>32</td>
+    </tr>
+    <tr>
+      <th>batch</th>
+      <td>32</td>
+    </tr>
+    <tr>
+      <th>activation</th>
+      <td>ReLU</td>
+    </tr>
+    <tr>
+      <th>optimizer</th>
+      <td>Adam</td>
+    </tr>
+    <tr>
+      <th>lr</th>
+      <td>0.001</td>
+    </tr>
+    <tr>
+      <th>weight</th>
+      <td>5.0</td>
+    </tr>
+    <tr>
+      <th>decay</th>
+      <td>0.0</td>
+    </tr>
+    <tr>
+      <th>dropout</th>
+      <td>0.0</td>
+    </tr>
+    <tr>
+      <th>bn</th>
+      <td>False</td>
+    </tr>
+  </tbody>
+</table></html>

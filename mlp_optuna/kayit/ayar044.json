@@ -1,0 +1,13 @@
+{
+  "inputs": 13,
+  "depth": 4,
+  "width": 128,
+  "batch": 16,
+  "activation": "GELU",
+  "optimizer": "Adam",
+  "lr": 0.0003406150478102799,
+  "weight": 2.7612578163675443,
+  "decay": 2.8887136958617093e-06,
+  "dropout": 0.04926545966637949,
+  "bn": false
+}

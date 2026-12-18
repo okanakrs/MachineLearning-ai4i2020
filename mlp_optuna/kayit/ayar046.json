@@ -1,0 +1,13 @@
+{
+  "inputs": 13,
+  "depth": 3,
+  "width": 64,
+  "batch": 16,
+  "activation": "Tanh",
+  "optimizer": "AdamW",
+  "lr": 7.57113449793144e-05,
+  "weight": 4.217712076720849,
+  "decay": 0.0013635708238995906,
+  "dropout": 0.03639384431228869,
+  "bn": false
+}

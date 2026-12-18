@@ -1,0 +1,117 @@
+<!doctype html><html lang="tr"><meta charset="utf-8"><title>Hızlı kontrol • Ödevde kullanma</title>
+    <style>body{font:17px/1.55 system-ui;color:#153549;max-width:1060px;margin:4% auto;padding:16px}
+    h1,h2{color:#086b69}img{width:100%}table{border-collapse:collapse;font-size:14px}
+    th,td{padding:8px;border-bottom:1px solid #ddd}th{background:#e1f3ef}div{overflow:auto}</style>
+    <h1>Hızlı kontrol • Ödevde kullanma</h1><p>Deney 1 · 11 giriş · 20 ağaç ·
+    Karar eşiği 0.202415</p>
+    <p>Beş katlamanın kat dışı tahminleri birleştirildi. Eşik ve model seçimi için kullanılan
+    F1 puanı 84.02%. İlk deney referans modeli içerir.</p>
+    <h2>Test sonuçları</h2><p>Seçilen model 1500 kayıttaki 51 arızanın 46 tanesini buldu.
+    Yanlış alarm sayısı 6, kaçırılan arıza sayısı 5.
+    Referansa göre test F1 farkı +0.00 yüzde puan.</p>
+    <div><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>F1</th>
+      <th>Precision</th>
+      <th>Recall</th>
+      <th>Accuracy</th>
+      <th>AP</th>
+      <th>AUC</th>
+      <th>TN</th>
+      <th>FP</th>
+      <th>FN</th>
+      <th>TP</th>
+      <th>Esik</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>Referans XGB</th>
+      <td>0.8932</td>
+      <td>0.88462</td>
+      <td>0.90196</td>
+      <td>0.99267</td>
+      <td>0.929</td>
+      <td>0.98408</td>
+      <td>1443.0</td>
+      <td>6.0</td>
+      <td>5.0</td>
+      <td>46.0</td>
+      <td>0.20241</td>
+    </tr>
+    <tr>
+      <th>Seçilen XGB</th>
+      <td>0.8932</td>
+      <td>0.88462</td>
+      <td>0.90196</td>
+      <td>0.99267</td>
+      <td>0.929</td>
+      <td>0.98408</td>
+      <td>1443.0</td>
+      <td>6.0</td>
+      <td>5.0</td>
+      <td>46.0</td>
+      <td>0.20241</td>
+    </tr>
+  </tbody>
+</table></div>
+    <p>Test bölümü önceki karşılaştırmada da kullanıldı. Sonuçların bağımsız doğrulaması için
+    yeni kayıtlar gerekir. Girdi önemleri nedensellik göstermez.</p>
+    <img src="ozet.png"><h2>Seçilen ayarlar</h2>
+    <table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>Değer</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>inputs</th>
+      <td>11.000</td>
+    </tr>
+    <tr>
+      <th>n_estimators</th>
+      <td>20.000</td>
+    </tr>
+    <tr>
+      <th>max_depth</th>
+      <td>5.000</td>
+    </tr>
+    <tr>
+      <th>eta</th>
+      <td>0.050</td>
+    </tr>
+    <tr>
+      <th>subsample</th>
+      <td>0.900</td>
+    </tr>
+    <tr>
+      <th>colsample_bytree</th>
+      <td>0.900</td>
+    </tr>
+    <tr>
+      <th>min_child_weight</th>
+      <td>1.000</td>
+    </tr>
+    <tr>
+      <th>scale_pos_weight</th>
+      <td>1.000</td>
+    </tr>
+    <tr>
+      <th>reg_lambda</th>
+      <td>1.000</td>
+    </tr>
+    <tr>
+      <th>reg_alpha</th>
+      <td>0.001</td>
+    </tr>
+    <tr>
+      <th>gamma</th>
+      <td>0.000</td>
+    </tr>
+  </tbody>
+</table>
+    <img src="girdiler.png"></html>

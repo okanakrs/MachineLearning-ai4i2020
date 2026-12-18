@@ -1,0 +1,10 @@
+{
+  "inputs": 11,
+  "n_estimators": 800,
+  "max_depth": 24,
+  "min_samples_split": 3,
+  "min_samples_leaf": 2,
+  "max_features": "sqrt",
+  "criterion": "gini",
+  "class_weight": null
+}

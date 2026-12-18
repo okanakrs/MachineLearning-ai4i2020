@@ -1,0 +1,117 @@
+<!doctype html><html lang="tr"><meta charset="utf-8"><title>XGBoost CUDA ile makine arızası sınıflandırması</title>
+    <style>body{font:17px/1.55 system-ui;color:#153549;max-width:1060px;margin:4% auto;padding:16px}
+    h1,h2{color:#086b69}img{width:100%}table{border-collapse:collapse;font-size:14px}
+    th,td{padding:8px;border-bottom:1px solid #ddd}th{background:#e1f3ef}div{overflow:auto}</style>
+    <h1>XGBoost CUDA ile makine arızası sınıflandırması</h1><p>Deney 80 · 11 giriş · 450 ağaç ·
+    Karar eşiği 0.633815</p>
+    <p>Beş katlamanın kat dışı tahminleri birleştirildi. Eşik ve model seçimi için kullanılan
+    F1 puanı 84.91%. İlk deney referans modeli içerir.</p>
+    <h2>Test sonuçları</h2><p>Seçilen model 1500 kayıttaki 51 arızanın 41 tanesini buldu.
+    Yanlış alarm sayısı 4, kaçırılan arıza sayısı 10.
+    Referansa göre test F1 farkı -2.34 yüzde puan.</p>
+    <div><table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>F1</th>
+      <th>Precision</th>
+      <th>Recall</th>
+      <th>Accuracy</th>
+      <th>AP</th>
+      <th>AUC</th>
+      <th>TN</th>
+      <th>FP</th>
+      <th>FN</th>
+      <th>TP</th>
+      <th>Esik</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>Referans XGB</th>
+      <td>0.87755</td>
+      <td>0.91489</td>
+      <td>0.84314</td>
+      <td>0.99200</td>
+      <td>0.92749</td>
+      <td>0.99170</td>
+      <td>1445.0</td>
+      <td>4.0</td>
+      <td>8.0</td>
+      <td>43.0</td>
+      <td>0.48207</td>
+    </tr>
+    <tr>
+      <th>Seçilen XGB</th>
+      <td>0.85417</td>
+      <td>0.91111</td>
+      <td>0.80392</td>
+      <td>0.99067</td>
+      <td>0.92826</td>
+      <td>0.99152</td>
+      <td>1445.0</td>
+      <td>4.0</td>
+      <td>10.0</td>
+      <td>41.0</td>
+      <td>0.63382</td>
+    </tr>
+  </tbody>
+</table></div>
+    <p>Test bölümü önceki karşılaştırmada da kullanıldı. Sonuçların bağımsız doğrulaması için
+    yeni kayıtlar gerekir. Girdi önemleri nedensellik göstermez.</p>
+    <img src="ozet.png"><h2>Seçilen ayarlar</h2>
+    <table class="dataframe">
+  <thead>
+    <tr style="text-align: right;">
+      <th></th>
+      <th>Değer</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <th>inputs</th>
+      <td>11.000000</td>
+    </tr>
+    <tr>
+      <th>n_estimators</th>
+      <td>450.000000</td>
+    </tr>
+    <tr>
+      <th>max_depth</th>
+      <td>9.000000</td>
+    </tr>
+    <tr>
+      <th>eta</th>
+      <td>0.035545</td>
+    </tr>
+    <tr>
+      <th>subsample</th>
+      <td>0.865668</td>
+    </tr>
+    <tr>
+      <th>colsample_bytree</th>
+      <td>0.739389</td>
+    </tr>
+    <tr>
+      <th>min_child_weight</th>
+      <td>0.642518</td>
+    </tr>
+    <tr>
+      <th>scale_pos_weight</th>
+      <td>2.437994</td>
+    </tr>
+    <tr>
+      <th>reg_lambda</th>
+      <td>2.716536</td>
+    </tr>
+    <tr>
+      <th>reg_alpha</th>
+      <td>0.010092</td>
+    </tr>
+    <tr>
+      <th>gamma</th>
+      <td>1.987914</td>
+    </tr>
+  </tbody>
+</table>
+    <img src="girdiler.png"><img src="parametreler.png"></html>

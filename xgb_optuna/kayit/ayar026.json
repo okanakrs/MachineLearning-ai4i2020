@@ -1,0 +1,13 @@
+{
+  "inputs": 11,
+  "n_estimators": 500,
+  "max_depth": 6,
+  "eta": 0.026693484631352668,
+  "subsample": 0.8939267206261637,
+  "colsample_bytree": 0.7084229631431932,
+  "min_child_weight": 0.1966578321762194,
+  "scale_pos_weight": 2.780762611573339,
+  "reg_lambda": 2.19744946611074,
+  "reg_alpha": 0.0011476047773940252,
+  "gamma": 1.0529202516666398
+}

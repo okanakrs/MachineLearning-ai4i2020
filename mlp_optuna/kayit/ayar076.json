@@ -1,0 +1,13 @@
+{
+  "inputs": 13,
+  "depth": 3,
+  "width": 64,
+  "batch": 16,
+  "activation": "ReLU",
+  "optimizer": "Adam",
+  "lr": 0.00044824977629311075,
+  "weight": 1.186143489724639,
+  "decay": 5.950745146059448e-05,
+  "dropout": 0.08290608888289905,
+  "bn": false
+}
